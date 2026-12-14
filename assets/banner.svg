@@ -31,7 +31,7 @@
 <div aria-hidden="true" style="position: absolute; inset: 0; background-image: radial-gradient(#16110e 1.1px, transparent 1.3px); background-size: 9px 9px; opacity: .06"></div>
 
 <div class="bn-pop" style="position: absolute; left: 36px; right: 36px; top: 22px; display: flex; justify-content: space-between; border-top: 3px solid #16110e; border-bottom: 3px solid #16110e; padding: 7px 0; background: #f4e9d2; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: .08em; text-transform: uppercase">
-<span>Issue 01 · Earth-716 · Hyderabad ⇄ Buffalo</span>
+<span>Issue 01 · Hyderabad ⇄ Buffalo</span>
 <span>LLM serving · Retrieval · Distillation</span>
 </div>
 

@@ -74,7 +74,7 @@ a:focus-visible{outline:3px solid #ec2a7a;outline-offset:3px}
 </style>
 <div class="rt" data-key="typewriter" style="width:900px;height:60px;background:#fffaf0;border:3px solid #16110e;overflow:hidden;color:#16110e;font-family:Archivo,sans-serif">
 <div style="padding: 16px 32px; background: #16110e; color: #fffaf0; font-family: 'Space Mono', monospace; font-size: 15px; overflow: hidden; white-space: nowrap">
-<span style="color: #ffa41b">rishi@earth-716</span><span style="color: #0f9a94">:~$ </span><span class="type">whoami → serving · retrieval · distillation, shipped</span><span class="caret" style="color: #ffa41b">▌</span>
+<span style="color: #ffa41b">rishi@buffalo</span><span style="color: #0f9a94">:~$ </span><span class="type">whoami → serving · retrieval · distillation, shipped</span><span class="caret" style="color: #ffa41b">▌</span>
 </div>
 
 </div>

@@ -1,6 +1,6 @@
 <a href="https://rishi-kolluru.vercel.app"><img src="assets/banner.svg" width="100%" alt="Rishi Kolluru — ML / AI engineer who makes LLMs fast, cheap and unbreakable. MS CS, University at Buffalo, Dec 2026. 12.2× throughput."></a>
 
-<img src="assets/typewriter.svg" width="100%" alt="rishi@earth-716:~$ whoami → serving · retrieval · distillation, shipped">
+<img src="assets/typewriter.svg" width="100%" alt="rishi@buffalo:~$ whoami → serving · retrieval · distillation, shipped">
 
 <img src="assets/in-this-issue-head.svg" width="100%" alt="In this issue: 3 systems, every number has a baseline">
 
@@ -34,4 +34,4 @@
   <a href="https://rishi-kolluru.vercel.app"><b>Portfolio ↗</b></a>
 </p>
 
-<p align="center"><sub>Rishi Kolluru · Earth-716 · Buffalo, NY — Learning in public. Building daily.</sub></p>
+<p align="center"><sub>Rishi Kolluru · Buffalo, NY — Learning in public. Building daily.</sub></p>
